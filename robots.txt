@@ -1,0 +1,9 @@
+# User-agent '*' applies these rules to all web crawlers
+User-agent: *
+Allow: /
+
+# Block non-indexable error handling page
+Disallow: /404.html
+
+# Direct crawlers to your active XML sitemap
+Sitemap: https://awnishpandey186-ux.github.io/sitemap.xml
