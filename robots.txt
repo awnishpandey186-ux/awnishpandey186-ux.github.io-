@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://awnishpandey186-ux.github.io/sitemap.xml
